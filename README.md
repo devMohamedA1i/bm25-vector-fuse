@@ -2,6 +2,8 @@
 
 Lightweight Reciprocal Rank Fusion (RRF) library for combining BM25 keyword scores with dense vector similarity in hybrid search pipelines.
 
+Built in Python for local AI, LLM, and RAG engineering workflows—designed to run offline with deterministic tests and zero paid API dependencies.
+
 ## The problem
 
 Pure vector search misses exact keyword matches; pure keyword search misses semantic similarity. Hybrid search runs both and merges results. Reciprocal Rank Fusion is a parameter-light, score-agnostic method that works well across domains without training.
